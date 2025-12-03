@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Introduction and Background</title>
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1 class="Heading1">Introduction and Background</h1>
+            <p>IFTDSS provides two approaches for assessing fire hazard and risk across the landscape based on the methods described in RMRS-GTR-235 <span class="span_2">Wildfire Risk and Hazard: Procedures for the First Approximation</span> (Calkin et. al., 2010a):</p>
+            <p>1. Worst-Case Flame Lengths Approach</p>
+            <ul>
+                <li>This approach is useful when the user is interested in identifying high fire hazard situations during <strong class="Strong">wind-driven wildfires.</strong></li>
+                <li>In the future, this tool will be useful for assessing the effectiveness of a fuel treatment at reducing the hazard of a fire burning as a head fire.</li>
+            </ul>
+            <p>2. Flame Length Probabilities Approach (see <a href="../Risk_by_Probabilities/Tutorial_E_1_Risk_Asmt_probability.htm" class="MCXref xref" xrefformat="{b}{h1}{/b}"><b>Tutorial E - Creating a Risk Assessment Using the Flame Length Probabilities Approach: Assessing Potential Risks Across a Landscape</b></a>)</p>
+            <ul>
+                <li>This approach differs from the worst-case flame length approach in that it considers the likelihood of a fire burning as a backing fire, a flanking fire, or a head fire given a random ignition in the landscape when determining the potential losses or benefits for an area represented by a pixel burning.</li>
+                <li>This approach is useful when the user is interested in identifying the potential consequences of an area represented by a pixel burning <b>under variable fire conditions</b> and/or assessing the potential ecological benefits of using fire as a management tool.</li>
+            </ul>
+            <p>The processes employed in IFTDSS uses a quantitative risk framework to approximate the expected loss and/or potential ecological benefits to valued resources (values at risk) from wildfire. In the risk assessment, burn probabilities and fire behavior potentials are estimated using the fire simulation modules<a href="../../10-Reference/RefFlamMap.htm" class="MCXref xref" xrefformat="{b}{h1}{/b}"><b>Fire Behavior (IFT-FlamMap)</b></a> and <a href="../../10-Reference/RefRAN.htm" class="MCXref xref" xrefformat="{b}{h1}{/b}"><b>Burn Probability from Random Ignition (IFT-FlamMap-RANDIG)</b></a>. The modeled output is coupled with data on human and ecological values at risk using a set of fire-effects response functions, with the goal of estimating the expected loss or potential benefit resulting from fire.&#160; </p>
+            <p>In this tutorial, we focus on the <strong class="Strong">worst-case flame lengths approach.</strong> This approach is referred to as the “worst case” estimation of fire risk because the flame length simulation is based on a single IFT-FlamMap run, where each pixel within the run areas is assumed to burn under the worst case conditions (i.e., by a head fire with the highest potential flame lengths). We’ll spatially identify areas surrounding the Olompali State Historic Park (located near Novato, California) where fire is likely to occur, and view potential losses/benefits from a burn based on set environmental conditions. </p>
+            <ul>
+                <li>This type of risk assessment should be used as a first approximation of how fire likelihood and fire behavior potentials across landscapes influence fire hazard and risk to social, economic, and ecological values within an area of interest. </li>
+                <li>The results can provide information useful for evaluating and prioritizing where to place treatments to reduce fire hazard and risk to valued resources.</li>
+            </ul>
+            <p data-mc-conditions="Default.ScreenOnly"><a href="Tutorial_D_1_Creating_Risk_Asmt_WCFL.htm">&lt;&lt; Back:&#160;Tutorial main page</a> | <a href="Tutorial_D_3_Setup_a_project.htm">Next: Setup a project &gt;&gt;</a></p>
+        </div>
+    </body>
+</html>

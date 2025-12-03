@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Crown Fire Behavior Spread Output Parameters</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <link href="../Resources/TableStyles/AlternatingRows.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1><a name="kanchor361"></a>Crown Fire Behavior Spread Output Parameters</h1>
+            <table class="TableStyle-AlternatingRows" style="caption-side: top;mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" cellspacing="0">
+                <col style="width: 15%;" class="Column-Column1" />
+                <col style="width: 20%;" class="Column-Column1" />
+                <col style="width: 65%;" class="Column-Column1" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">Name
+                </th>
+                        <th class="HeadE-Column1-Header1">Units
+                </th>
+                        <th class="HeadD-Column1-Header1">Brief Description
+                </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor362"></a>Active Crown Fire
+                </td>
+                        <td class="BodyE-Column1-Body1">Yes or No
+                </td>
+                        <td class="BodyD-Column1-Body1">Either <i>Yes</i> or <i>No</i>. This parameter indicates whether conditions are such that a fire can maintain itself as an active crown fire. If the active ratio is greater than or equal to 1, then Active Crown Fire is <i>Yes</i>.&#160;If the active ratio is less than 1, then Active Crown Fire is <i>No</i>.
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor363"></a>Active Ratio
+                </td>
+                        <td class="BodyE-Column1-Body2">A ratio
+                </td>
+                        <td class="BodyD-Column1-Body2">The  crown fire rate of spread divided by the critical crown fire rate of spread.&#160;If the active ratio is greater than or equal to 1, then the fire may be an active crown fire (Van Wagner, <a href="Bibliography.htm#VanWagner1989">1989</a>; Van Wagner, <a href="Bibliography.htm#VanWagner1993">1993</a>; Finney, <a href="Bibliography.htm#Finney1998">1998</a>; Scott and Reinhardt, <a href="Bibliography.htm#ScottandReinhardt2001">2001</a>).
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor364"></a>Critical Crown Rate of Spread
+                </td>
+                        <td class="BodyE-Column1-Body1">Chains per hour, meters per minute
+                </td>
+                        <td class="BodyD-Column1-Body1">The rate at which a crown fire must spread to maintain itself as an active crown fire (Van Wagner, <a href="Bibliography.htm#VanWagner1977">1977</a>).&#160;Critical crown rate of spread is a function of the canopy bulk density, from which it is calculated.
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor365"></a>Critical Surface Flame Length
+                </td>
+                        <td class="BodyE-Column1-Body2">Feet, meters
+                </td>
+                        <td class="BodyD-Column1-Body2">Associated with the critical surface intensity required for transition to crown fire.
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor366"></a>Critical Surface Intensity
+                </td>
+                        <td class="BodyE-Column1-Body1">Btus per feet per second, kilowatts per meter
+                </td>
+                        <td class="BodyD-Column1-Body1">The fireline intensity of the surface fire required for a transition from a surface fire to a crown fire.&#160; Critical surface intensity is calculated from foliar moisture content and canopy base height.
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor367"></a>Crown Fire Area
+                </td>
+                        <td class="BodyE-Column1-Body2">Acres, hectares
+                </td>
+                        <td class="BodyD-Column1-Body2">Assumes an elliptically shaped fire.&#160;The model is in Rothermel (<a href="Bibliography.htm#Rothermel1991">1991</a>, p.16).
+                    
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor368"></a>Crown Fire Length-to-Width Ratio
+                </td>
+                        <td class="BodyE-Column1-Body1">A ratio
+                </td>
+                        <td class="BodyD-Column1-Body1">Based on 20-foot wind speed as described by Rothermel (1991, p.16).
+                    
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor369"></a>Crown Fire Perimeter
+                </td>
+                        <td class="BodyE-Column1-Body2">Chains, meters
+                </td>
+                        <td class="BodyD-Column1-Body2">Assumes an elliptically shaped fire.&#160;The model is in Rothermel (1991, p.16).
+                    
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor370"></a>Crown Rate of Spread
+                </td>
+                        <td class="BodyE-Column1-Body1">Chains per hour, meters per minute
+                </td>
+                        <td class="BodyD-Column1-Body1">The  forward spread rate of a crown fire estimated using Rothermel's (1991) crown fire spread model.&#160;Crown fire rate of spread is the overall spread for a sustained run over several hours.&#160;The spread rate includes the effects of spotting and is calculated from 20-ft wind speed and surface fuel moisture values.&#160;Crown fire rate of spread does not consider a description of the overstory.
+                    
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor371"></a>Crown Spread Distance
+                </td>
+                        <td class="BodyE-Column1-Body2">Chains, meters
+                </td>
+                        <td class="BodyD-Column1-Body2">The forward spread distance of a crown fire calculated from crown rate of spread and elapsed time.&#160;Crown fire spread distance is the overall spread distance for a sustained run over several hours.&#160;The spread distance includes the effects of spotting.
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor372"></a>Fire Type
+                </td>
+                        <td class="BodyE-Column1-Body1">Drop-down choice of fire type
+                </td>
+                        <td class="BodyD-Column1-Body1">One of the following four fire types: 
+                    <ul class="ul_1"><li class="li_1">Surface (understory fire) </li><li class="li_1">Torching (passive crown fire; surface fire with occasional torching trees) </li><li class="li_2">Conditional crown (active crown fire possible if the fire transitions to the overstory) 
+                        </li><li class="li_2">Crowning (active crown fire; fire spreading through the overstory crowns)
+                        </li></ul><br />(Van Wagner, 1993; Finney, 1998; Scott and Reinhardt, 2001)</td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor373"></a>Transition Ratio
+                </td>
+                        <td class="BodyE-Column1-Body2">A ratio
+                </td>
+                        <td class="BodyD-Column1-Body2">The surface fireline intensity divided by the critical surface intensity.&#160; If the transition ratio is greater than or equal to 1, then the surface fireline intensity is sufficient for a transition to crown fire (Van Wagner, 1989; Van Wagner, 1993; Finney, 1998; Scott and Reinhardt, 2001).
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyB-Column1-Body1"><a name="kanchor374"></a>Transition to Crown Fire
+                </td>
+                        <td class="BodyB-Column1-Body1">Yes or No
+                </td>
+                        <td class="BodyA-Column1-Body1">Either <i>Yes</i> or <i>No</i>. This parameter indicates whether the fire is likely to transition from being a surface fire to being a crown fire.&#160;The calculation depends on the transition ratio.<br /><br />If the transition ratio is greater than or equal to 1, then it is likely that the fire will transition to a crown fire (<i>Yes</i>).<br /><br />If the transition ratio is less than 1, then it isn't likely that the fire will transition to crown fire (<i>No</i>).
+                </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

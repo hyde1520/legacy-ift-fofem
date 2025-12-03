@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>FEPS and Fire Information</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1>FEPS and Fire Information</h1>
+            <p>As implemented in IFTDSS and BlueSky, FEPS calculates hourly consumption and emissions for a 24-hour period.  For fire events that span multiple days, each day should be represented by a different run.</p>
+            <h2>Fire Size</h2>
+            <p>Enter the size of the fire for each 24-hour period.</p>
+            <h2>Fire Shape</h2>
+            <p>Enter either Oval for wildfires or Linear for prescribed burns.</p>
+            <h2>Fuel Consumption</h2>
+            <p>Fuel consumption values can be calculated in either <a href="../10-Reference/RefConsume.htm">Consume</a> or <a href="../10-Reference/RefFOFEM.htm">IFT-FOFEM</a>.  Consume and FEPS can only be run together for a single fuelbed in the FFA.  For burn units with multiple fuelbeds, total fuel consumption and emissions can be calculated in a Consume run and then manually entered in the FEPS pathway.</p>
+            <p>Four inputs are required:</p>
+            <ul style="list-style-type: square;">
+                <li>Flaming consumption (fuel consumption during the flaming phase of combustion)</li>
+                <li>Smoldering consumption (fuel consumption during the smoldering phase of combustion)</li>
+                <li>Residual consumption (fuel consumption during the residual smoldering phase of combustion).</li>
+                <li>Duff fuel moisture (%)</li>
+            </ul>
+            <h2>Total Emissions</h2>
+            <p>FEPS calculates hourly emissions for the following pollutant species:</p>
+            <ul style="list-style-type: square;">
+                <li>PM<sub>2.5</sub> (particulate matter &lt; 2.5 microns in diameter)</li>
+                <li>PM<sub>10</sub> (particulate matter &lt; 10 microns in diameter)</li>
+                <li>CO (carbon monoxide)</li>
+                <li>CO<sub>2</sub> (carbon dioxide)</li>
+                <li>CH<sub>4</sub> (methane)</li>
+                <li>NO<sub>x</sub> (mono-nitrogen oxides)</li>
+                <li>NH<sub>3</sub> (ammonia)</li>
+                <li>SO<sub>2</sub> (sulfur dioxide)</li>
+                <li>VOC (volatile organic compounds)</li>
+            </ul>
+            <p>Total emissions by pollutant species can be calculated using Consume and IFT-FOFEM.  Consume outputs all pollutants allowed by FEPS.  IFT-FOFEM calculates total emission for all pollutant species except for NH<sub>3</sub> and VOC.</p>
+        </div>
+    </body>
+</html>

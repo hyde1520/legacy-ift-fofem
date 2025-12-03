@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Uploading a Shapefile to IFTDSS</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1><a name="kanchor1304"></a>Uploading a Shapefile to IFTDSS</h1>
+            <p>From the homepage, click on <b>Data</b> on the menu. Once in the <b>Saved Data Sets</b> screen select the <b>Shapefile Data</b> tab. The <b>Upload Shapefile</b> link is in the upper left corner of the <b>Shapefile Data</b> tab.</p>
+            <p>
+                <img src="../Resources/Images/Concepts_2015/JH_Homepage_Data_2_722x332.jpg" style="width: 722;height: 332;" />
+            </p>
+            <p>Before uploading a shape file ensure you have the 4 needed individual files that compose a shape file data set; .shp .shx .prj &amp; .dbf.</p>
+            <p>When uploading a shapefile you have 2 options</p>
+            <ol>
+                <li value="1">You may upload the needed files individually</li>
+                <li value="2">You may upload a zip file with the needed files</li>
+            </ol>
+            <p>
+                <img src="../Resources/Images/Concepts_2015/JH_Caution_26x26.jpg" style="width: 26;height: 26;" />You may not have the files in a subdirectory</p>
+            <p>
+                <img src="../Resources/Images/Concepts_2015/JH_Caution_26x26.jpg" style="width: 26;height: 26;" />There should not be more than one shape in a zip folder</p>
+            <p><b style="color: #800000;">Known issue:</b><span style="color: #800000;">&#160;You will need to import locally-developed shapefiles.</span>
+            </p>
+            <p>&#160;</p>
+            <p>Follow the instructions on the “<a href="DataSetsUploading.htm" class="MCXref xref"><b>Uploading a Data Set to IFTDSS</b></a>” page.</p>
+            <p>
+                <img src="../Resources/Images/Concepts_2015/JH_shpfile_uploading_page2_736x702.png" style="width: 736;height: 702;" />
+            </p>
+            <p>If you experience a display issue the problem is most likely a projection issue. Double check your .prj file and try again. If the issue persists you may need to re-project the file in a GIS software package and then try again.</p>
+            <p>Double check your shape file uploaded properly by clicking on the gear icon in the <b>Action</b> column and click on <b>Edit</b>. </p>
+            <p>
+                <img src="../Resources/Images/Concepts_2015/JH_shpfile_list_786x419.png" style="width: 786;height: 419;" />
+            </p>
+            <p>Once the map shows up you will need to zoom in to an appropriate level so you can see the shape. If your shape still isn’t visible ensure the <b>Shapefile Geometry</b> box is checked under the <b>Overlay</b> heading is CHECKED.<img src="../Resources/Images/Concepts_2015/JH_baselayer_shape_zoom_631x488.png" style="width: 631;height: 488;" /></p>
+            <p>
+                <img src="../Resources/Images/Concepts_2015/JH_Caution_26x26.jpg" style="width: 26;height: 26;" />If when examining your shape you notice extra classes in the legend for your shapefile geometry, you must have multiple polygons within your shapefile. You can rename and change the color of each of the classes individually. If you wish to change the color of a shape and it has multiple classes you want to be identical in color you will have to copy and paste the color code for each layer.</p>
+            <p>
+                <img src="../Resources/Images/Concepts_2015/JH_colorwheel.png" />
+            </p>
+        </div>
+    </body>
+</html>

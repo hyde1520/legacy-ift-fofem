@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Surface Fire Spread and Intensity Input Options –  Wind Speed</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <link href="../Resources/TableStyles/AlternatingRows.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1><a name="kanchor1441"></a>Surface Fire Behavior Input Options –  Wind Speed</h1>
+            <table style="caption-side: top;mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" class="TableStyle-AlternatingRows" cellspacing="0">
+                <col style="width: 15%;" class="Column-Column1" />
+                <col style="width: 20%;" class="Column-Column1" />
+                <col style="width: 65%;" class="Column-Column1" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">Name
+                </th>
+                        <th class="HeadE-Column1-Header1">Units
+                </th>
+                        <th class="HeadD-Column1-Header1">Brief Description
+                </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor1442"></a>Wind speed<MadCap:conditionalText data-mc-conditions="Default.LaterRelease"><a name="kanchor1443"></a>is entered as one of five choices
+</MadCap:conditionalText></td>
+                        <td class="BodyE-Column1-Body1">Miles per hour, kilometers per hour<MadCap:conditionalText data-mc-conditions="Default.LaterRelease">; value between 0.1 and 1
+</MadCap:conditionalText></td>
+                        <td class="BodyD-Column1-Body1">
+                            <MadCap:conditionalText data-mc-conditions="Default.LaterRelease">Choose one of the following options:<br /></MadCap:conditionalText>
+                            <ul style="list-style-type: square;">
+                                <MadCap:conditionalText data-mc-conditions="Default.LaterRelease">
+                                    <li><a name="kanchor1444"></a>10-m wind and calculated wind adjustment factor.<br /><br />With this option, you enter a wind speed at 10 meters above the vegetation on the worksheet and the WAF is calculated. WAF is applied to 20-ft wind, which is estimated from 10-m wind.</li>
+                                    <li><a name="kanchor1445"></a>10-m wind and input wind adjustment factor.<br /><br />With this option, you enter wind speed at 10 meters above the vegetation and WAF  on the worksheet. The module reduces 10-m (32.8-ft) wind speeds to 20-ft wind speeds. The WAF is applied to 20-ft wind speeds to get midflame wind speeds.</li>
+                                    <li><a name="kanchor1446"></a>20-ft wind and calculated wind adjustment factor.<br /><br />With this option, you enter wind speed at 20 feet above the vegetation on the worksheet. The WAF is calculated from overstory description and fuel model for exposed fuel. The calculations do not take into account surrounding vegetation or location in the terrain.</li>
+                                    <li><a name="kanchor1447"></a>20-ft wind and input wind adjustment factor.<br /><br />With this option, you enter wind speed at 20 feet above the vegetation and WAF  on the worksheet. WAF depends on sheltering of surface fuels from the wind, location on the terrain, and fuel model for exposed fuel. 20-ft wind x WAF = midflame wind.</li>
+                                </MadCap:conditionalText>
+                                <li><a name="kanchor1448"></a>Midflame wind speed.<br /><br />With this option, you enter the wind speed that exists at midflame height above the fuel bed; this wind speed affects surface fire spread. Midflame wind is often called eye-level wind.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyB-Column1-Body2"><a name="kanchor1449"></a>Impose maximum reliable effective wind speed limit?
+                </td>
+                        <td class="BodyB-Column1-Body2">Yes<MadCap:conditionalText data-mc-conditions="Default.LaterRelease"> or No
+</MadCap:conditionalText></td>
+                        <td class="BodyA-Column1-Body2"><i>Yes</i>: When the effective wind speed exceeds a maximum reliable wind speed, which is a function of reaction intensity, the maximum reliable value is used in the calculations.<MadCap:conditionalText data-mc-conditions="Default.LaterRelease"><br /><br /><i>No</i>: The value for effective wind speed is used, without imposing a limit.
+</MadCap:conditionalText></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

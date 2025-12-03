@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Tutorial H – Creating a Values-at-Risk Map for use in the IFTDSS Risk Assessment Workflows</title>
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1 class="Title"><a name="kanchor1012"></a>Tutorial H – Creating a Values-at-Risk Map for use in the IFTDSS Risk Assessment Workflows</h1>
+            <p>
+                <img src="../../Resources/Images/Tutorial_creating_VARs_2015/2_0_Tutorial_H_cap_10_349x259.png" style="float: right;width: 349;height: 259;" alt="Polygon editing menu with the polygon colorwheel prominently displayed." />IFTDSS provides two approaches for assessing fire hazard and risk across the landscape. These include the Worst-Case Flame Length Approach and Flame Length Probabilities Approaches. Both of these approaches require the user to define values-at-risk, and map these out as a series of polygons. This tutorial will walk you through the process of defining and creating a values-at-risk map.&#160; Steps covered in this tutorial include: </p>
+            <ul class="ul_1">
+                <li><a href="Tutorial_H_1_Background.htm">Background on Values-at-Risk</a>
+                </li>
+                <li><a href="Tutorial_H_2_response_functions.htm">Response Functions (Definitions)</a>
+                </li>
+                <li><a href="Tutorial_H_3_VAR_methods.htm">Defining Values-at-Risk: Methods</a>
+                </li>
+                <li><a href="Tutorial_H_4_VAR_freeformpoly.htm">Defining Values-at-Risk: Using the Free-form Drawing Method to Create Values-at-Risk Polygons</a>
+                </li>
+                <li><a href="Tutorial_H_5_VAR_point_click.htm">Defining Values-at-Risk: Using the Point-and-Click Method to Create Values-at-Risk Polygons</a>
+                </li>
+                <li><a href="Tutorial_H_6_VAR_larger.htm">Defining Larger Values-at-Risk</a>
+                </li>
+                <li><a href="Tutorial_H_7_VAR_smaller.htm">Defining Smaller Values-at-Risk</a>
+                </li>
+                <li><a href="Tutorial_H_8_VAR_editing.htm">Editing Values-at-Risk</a>
+                </li>
+                <li><a href="Tutorial_H_9_VAR_background.htm">Defining Values-at-Risk: Assigning a Background</a>
+                </li>
+                <li><a href="Tutorial_H_10_VAR_reviewandsave.htm">Reviewing and Saving a Values-at-Risk Map</a>
+                </li>
+                <li><a href="Tutorial_H_11_VAR_wrapup.htm">Review and Additional Help</a>
+                </li>
+            </ul>
+            <p class="centeredmiddle" data-mc-conditions="Default.ScreenOnly"><b><a href="Tutorial_H_10_29_15.pdf">A PDF version of this tutorial is available here.</a></b>
+            </p>
+            <div>
+                <form>
+                    <fieldset class="note">
+                        <legend>&#160;&#160;&#160;Note&#160;&#160;&#160;</legend>
+                        <p class="noteBody">For this tutorial we will use the example area at the following coordinates:</p>
+                        <ul>
+                            <li><b>North:</b> 38.155672364916</li>
+                            <li><b>East:</b> -122.5502871142</li>
+                            <li><b>South:</b> 38.120028050516</li>
+                            <li><b>West:</b> -122.5986956225</li>
+                        </ul>
+                    </fieldset>
+                </form>
+            </div>
+            <div>
+                <form>
+                    <fieldset class="note">
+                        <legend>&#160;&#160;&#160;Note&#160;&#160;&#160;</legend>
+                        <p class="noteBody">This tutorial focuses on the creation of a values at risk map and assumes your <a href="../../03-Concepts/ProjCreate.htm">project is set up</a> and a Risk Assessment <a href="../../03-Concepts/ProjRun.htm">run has been started</a>. </p>
+                    </fieldset>
+                </form>
+            </div>
+            <div>
+                <form>
+                    <fieldset class="note">
+                        <legend>&#160;&#160;&#160;Note&#160;&#160;&#160;</legend>
+                        <p class="noteBody">All references cited in this tutorial are in the IFTDSS online help bibliography; access it by navigating to <strong class="Strong">Reference Material &gt; Bibliography.</strong></p>
+                    </fieldset>
+                    <p data-mc-conditions="Default.ScreenOnly"><a href="Tutorial_H_1_Background.htm">Next:&#160;Values-at-risk background &gt;&gt;</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Polygon Advanced Edit: edit pixels within a user-drawn polygon</title>
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1>Polygon Advanced Edit: edit pixels within a user-drawn polygon</h1>
+            <p>
+                <MadCap:conditionalText data-mc-conditions="Default.ScreenOnly">Using the Polygon Advanced Editing feature allows you to edit multiple pixels at a time within a polygon. After <a href="Tutorial_F_3_Editing_data_w_data_studio.htm">beginning a session in data studio</a>, use the following steps to point edit: </MadCap:conditionalText>
+            </p>
+            <p data-mc-conditions="Default.PrintOnly">To edit multiple pixels at once within a polygon, follow the steps below:</p>
+            <ol style="list-style-type: upper-alpha;">
+                <li value="1" data-mc-conditions="">Select the <b>Polygon Advanced Editing</b> tool</li>
+                <li value="2" data-mc-conditions="">A dialogue box will appear on the left, ensure you have the polygon/feature that you want to alter specified</li>
+                <li value="3" data-mc-conditions=""> Specify the conditions under which pixels should be changed, and what changes should be made.</li>
+            </ol>
+            <p data-mc-conditions="">In the image below, we are locating all pixels where the fuel model is equal to Fuel Model GR1(101) , and modifying them to make the Fuel Model GR2 (102).</p>
+            <p data-mc-conditions="">
+                <img src="../../Resources/Images/Concepts_2015/2_0_DataSetsEditing_8_673x438.png" class="img_2" alt="The 'advanced edit' window as described in the text." style="width: 673;height: 438;" />
+            </p>
+            <p>The criteria under which a pixel may be changed allow for flexibility. You may specify to select pixels that are:</p>
+            <ul>
+                <li>equal to</li>
+                <li>less than</li>
+                <li>greater than</li>
+                <li>equal to or less than</li>
+                <li>equal to or greater than</li>
+                <li>has no assigned value</li>
+            </ul>
+            <p>It is also possible to modify pixels based on multiple criteria by selecting the <b>add more criteria</b> option</p>
+            <p>
+                <img src="../../Resources/Images/Concepts_2015/2_0_DataSetsEditing_5_485x186.png" class="img_2" style="width: 485;height: 186;" alt="The 'add more criteria' option as described in the text." />
+            </p>
+            <p>The same is true for the modification made to the pixels; to add modifications select the <b>modify more values</b> option</p>
+            <p>
+                <img src="../../Resources/Images/Concepts_2015/2_0_DataSetsEditing_6_325x223.png" class="img_2" style="width: 325;height: 223;" alt="The 'modify more values' option as described in text." />
+            </p>
+            <p>For the example, in the image below, we have selected to change all Fuel Model GR1(101) pixels on a slope greater than 60% to Fuel Model GR3(103). </p>
+            <p>
+                <img src="../../Resources/Images/Concepts_2015/2_0_DataSetsEditing_9_669x481.png" class="img_2" alt="The 'polygon edit' window open. The polygon being edited is highlighted." style="width: 669;height: 481;" />
+            </p>
+            <p>Once your changes are made, click <b>submit</b> at the bottom of the dialogue box.</p>
+            <p>
+                <img src="../../Resources/Images/Concepts_2015/JH_Caution_39x39.jpg" style="width: 39;height: 39;" />Once you have made all the necessary edits, be sure to click the <b>Save All</b> button (circled in red below) to ensure all edits are saved:</p>
+            <p>
+                <img src="../../Resources/Images/Concepts_2015/2_0_DataSetsEditing_10_673x93.png" alt="'Save all' button on the map toolbar." style="width: 673;height: 93;" />
+            </p>
+            <p data-mc-conditions="Default.ScreenOnly"><a href="Tutorial_F_5_advanced_edit.htm">&lt;&lt; Back: Advance editing</a> | <a href="Tutorial_F_7_review_wrapup.htm">Next: Review and wrap-up &gt;&gt;</a></p>
+        </div>
+    </body>
+</html>

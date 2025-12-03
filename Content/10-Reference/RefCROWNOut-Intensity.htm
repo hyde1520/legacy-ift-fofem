@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Crown Fire Behavior Intensity Output Parameters</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <link href="../Resources/TableStyles/AlternatingRows.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1><a name="kanchor755"></a>Crown Fire Behavior Intensity Output Parameters</h1>
+            <table class="TableStyle-AlternatingRows" style="caption-side: top;mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" cellspacing="0">
+                <col style="width: 15%;" class="Column-Column1" />
+                <col style="width: 20%;" class="Column-Column1" />
+                <col style="width: 65%;" class="Column-Column1" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">Name
+                    </th>
+                        <th class="HeadE-Column1-Header1">Units
+                    </th>
+                        <th class="HeadD-Column1-Header1">Brief Description
+                    </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor756"></a>Canopy Heat per Unit Area
+                    </td>
+                        <td class="BodyE-Column1-Body1">Btus per feet<sup class="sup_1">2</sup>,&#160;
+                        kilojoules per meter<sup class="sup_1">2</sup></td>
+                        <td class="BodyD-Column1-Body1">Estimated from crown load as described by Rothermel (<a href="Bibliography.htm#Rothermel1991">1991</a>).&#160; Canopy heat per unit area is added to the surface heat per unit area to get crown fire heat per unit area, which is used to calculate crown fireline intensity.
+                        
+                    </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor757"></a>Crown Fire Heat per Unit Area
+                    </td>
+                        <td class="BodyE-Column1-Body2">Btus per feet<sup class="sup_1">2</sup>, kilojoules per meter<sup class="sup_1">2</sup></td>
+                        <td class="BodyD-Column1-Body2">The sum of surface fire heat per unit area and canopy heat per unit area. Crown fire heat per unit area is used to calculate crown fireline intensity.
+                    </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor758"></a>Crown Fireline Intensity
+                    </td>
+                        <td class="BodyE-Column1-Body1">Btus per feet per second, kilowatts per meter
+                    </td>
+                        <td class="BodyD-Column1-Body1">Calculated from surface heat per unit area, crown fire heat per unit area, and crown rate of spread as described by Rothermel (1991).&#160;Crown fireline intensity is used to calculate crown flame length and the power of the fire.
+                        
+                    </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor759"></a>Crown Flame Length
+                    </td>
+                        <td class="BodyE-Column1-Body2">Feet, meters
+                    </td>
+                        <td class="BodyD-Column1-Body2">Crown flame length, based on 20-foot wind speeds, is calculated from crown fireline intensity as described by Rothermel (1991). Crown flame length is used to find the power of the fire.
+The flame length equation is from Thomas (<a href="Bibliography.htm#Thomas1962">1962</a>).                 
+                    </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor760"></a>Crown Load
+                    </td>
+                        <td class="BodyE-Column1-Body1">Tons per acre, tonne per hectare (Mg/ha) 
+                        
+                    </td>
+                        <td class="BodyD-Column1-Body1">Used to calculate crown fireline intensity as described by Rothermel (1991).&#160;Crown load is found by multiplying canopy bulk density by the difference between canopy height and canopy base height.
+                        
+                    </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor761"></a>Power of the Fire
+                    </td>
+                        <td class="BodyE-Column1-Body2">Feet-pound per second per feet<sup class="sup_1">2</sup>, meter-kilogram per second per meter<sup class="sup_1">2</sup></td>
+                        <td class="BodyD-Column1-Body2">The rate at which energy is released from a fire, calculated on a unit-area basis.&#160;This power is the source of energy that produces the convection column.&#160; If the power of the fire is greater than the power of the wind, then the fire-wind system is dominated by the energy of the fire.&#160;Such fires are said to be plume dominated.
+Power of the fire is described by Rothermel (1991) based on work by Byram (<a href="Bibliography.htm#Byram1959">1959</a>).                    </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor762"></a>Power of the Wind
+                    </td>
+                        <td class="BodyE-Column1-Body1">Feet-pound per second per feet<sup class="sup_1">2</sup>, meter-kilogram per second per meter<sup class="sup_1">2</sup></td>
+                        <td class="BodyD-Column1-Body1">The rate of kinetic energy in the wind field. It is expressed in the same units as the power of the fire.&#160; If the power of the wind is greater than the power of the fire, then the fire-wind system is dominated by the energy of the wind.&#160; Such fires are said to be wind-driven.&#160;Power of the wind is described by Rothermel (1991) based on work by Byram (1959).
+                    </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor763"></a>Power Ratio
+                    </td>
+                        <td class="BodyE-Column1-Body2">A ratio</td>
+                        <td class="BodyD-Column1-Body2"><a name="kanchor764"></a>The power of the fire divided by the power of the wind.&#160; If the power ratio is less than one (i.e., the power of the wind is greater than the power of the fire), the fire is estimated to be wind-driven.
+If the power ratio is greater than one (i.e., the power of the fire is greater than the power of the wind), the fire is plume-dominated.</td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyB-Column1-Body1"><a name="kanchor765"></a>Wind-driven Fire
+                    </td>
+                        <td class="BodyB-Column1-Body1">Yes or No
+                    </td>
+                        <td class="BodyA-Column1-Body1"> <i>Yes</i> indicates that it is a wind-driven fire (i.e., the power of the wind is greater than the power of the fire). <i>No</i> indicates that it is a plume-dominated fire (i.e., the power of the fire is greater than the power of the wind).
+                    </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

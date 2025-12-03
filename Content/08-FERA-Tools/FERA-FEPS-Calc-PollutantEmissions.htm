@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Pollutant Emission Rates</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <link href="../Resources/TableStyles/AlternatingRows.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1>Pollutant Emission Rates</h1>
+            <p>Emissions rates by pollutant species are a function of empirical emission factors, the total consumption rate, and a calculated combustion efficiency.</p>
+            <h2>All Pollutants</h2>
+            <p>The following general equation applies to all pollutants.</p>
+            <p>
+                <img src="../GeneratedImages/Equations/Equation14.svg" alt="" class="mcReset" />
+            </p>
+            <p>The following table provides the definitions of these variables.</p>
+            <table style="mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" class="TableStyle-AlternatingRows" cellspacing="0">
+                <col style="width: 142px;" class="Column-Column1" />
+                <col style="width: 163px;" class="Column-Column1" />
+                <col style="width: 542px;" class="Column-Column1" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">
+                            <p>Variable</p>
+                        </th>
+                        <th class="HeadE-Column1-Header1">
+                            <p>Units</p>
+                        </th>
+                        <th class="HeadD-Column1-Header1">
+                            <p>Definition</p>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>ER<sub>a,i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>lb/min</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Emission rate of pollutant a at hour i</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>CR<sub>Tot,i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>tons/hr</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>Total consumption rate at hour i.</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>K<sub>EF</sub><sub>,a</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>g/kg</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Emissions factor coefficient for pollutant a</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>EF<sub>a</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>g/kg</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>Emissions factor coefficient for pollutant a</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>C<sub>Eff,i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>%</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Combustion efficiency at hour i.</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>CR<sub>Tot</sub><sub>,</sub><sub>i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>%</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>Total consumption rate at hour i</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>2</p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>—</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Metric conversion factor lb/ton to g/kg </p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyB-Column1-Body2">
+                            <p>60</p>
+                        </td>
+                        <td class="BodyB-Column1-Body2">
+                            <p>min/hr</p>
+                        </td>
+                        <td class="BodyA-Column1-Body2">
+                            <p>Minutes per hour conversion factor</p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3>Emissions Factors Constants and Coefficients</h3>
+            <table style="mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" class="TableStyle-AlternatingRows" cellspacing="0">
+                <col class="Column-Column1" style="width: 147px;" />
+                <col class="Column-Column1" style="width: 328px;" />
+                <col class="Column-Column1" style="width: 170px;" />
+                <col class="Column-Column1" style="width: 248px;" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">
+                            <p>Pollutant</p>
+                        </th>
+                        <th class="HeadE-Column1-Header1">
+                            <p>Name</p>
+                        </th>
+                        <th class="HeadE-Column1-Header1">
+                            <p>Constant <br />(Kef; g/kg)</p>
+                        </th>
+                        <th class="HeadD-Column1-Header1">
+                            <p>Coefficient <br />(EFa; g/kg)</p>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>PM<sub>2.5</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>Particulate matter &lt;2.5 µm</p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>67.4</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>1833</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>PM<sub>10</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>Particulate matter &lt;10 µm</p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>&#160;</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>&#160;</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>CO</p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>Carbon monoxide</p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>961</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>984</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>CO<sub>2</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>Carbon dioxide</p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>0</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>1833</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>CH<sub>4</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>Methane</p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>42.7</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>43.2</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>NO<sub>x</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>Mono-nitrogen oxides</p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>&#160;</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>&#160;</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>NH<sub>3</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>Ammonia</p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>&#160;</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>&#160;</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>SO<sub>2</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>Sulfur dioxide</p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>&#160;</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>&#160;</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyB-Column1-Body1">
+                            <p>VOC</p>
+                        </td>
+                        <td class="BodyB-Column1-Body1">
+                            <p>Volatile organic compounds</p>
+                        </td>
+                        <td class="BodyB-Column1-Body1">
+                            <p>&#160;</p>
+                        </td>
+                        <td class="BodyA-Column1-Body1">
+                            <p>&#160;</p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Combustion Efficiency</h2>
+            <p>Combustion efficiency is calculated as:</p>
+            <p>
+                <img src="../GeneratedImages/Equations/Equation15.svg" alt="" class="mcReset" />
+            </p>
+            <p>The following table provides the definitions of these variables.</p>
+            <table style="mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" class="TableStyle-AlternatingRows" cellspacing="0">
+                <col class="Column-Column1" />
+                <col class="Column-Column1" style="width: 107px;" />
+                <col class="Column-Column1" style="width: 714px;" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">
+                            <p>Variable</p>
+                        </th>
+                        <th class="HeadE-Column1-Header1">
+                            <p>Units</p>
+                        </th>
+                        <th class="HeadD-Column1-Header1">
+                            <p>Definition</p>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>C<sub>Eff,i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>—</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Combustion efficiency at hour i</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>CR<sub>F,i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>Tons/hr</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>Flaming phase consumption rate at hour i</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>CR<sub>S,i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>Tons/hr</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Smoldering phase consumption rate at hour i</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>CR<sub>RS,i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>Tons/hr</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>Residual smoldering phase consumption rate at hour i</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>0.9</p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>%</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Flaming phase combustion efficiency coefficient</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyB-Column1-Body2">
+                            <p>0.76</p>
+                        </td>
+                        <td class="BodyB-Column1-Body2">
+                            <p>%</p>
+                        </td>
+                        <td class="BodyA-Column1-Body2">
+                            <p>Combustion efficiency coefficient for smoldering and residual smoldering phase.</p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Total Emissions</h2>
+            <p>Total emissions are calculated by numerically integrating the calculated hourly emission rates over the run. A trapezoidal approximation is used for the numerical integration.</p>
+            <p>
+                <img src="../GeneratedImages/Equations/Equation16.svg" alt="" class="mcReset" />
+            </p>
+            <p>The following table provides the definitions of these variables.</p>
+            <table style="mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" class="TableStyle-AlternatingRows" cellspacing="0">
+                <col style="width: 123px;" class="Column-Column1" />
+                <col style="width: 112px;" class="Column-Column1" />
+                <col style="width: 448px;" class="Column-Column1" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">
+                            <p>Variable</p>
+                        </th>
+                        <th class="HeadE-Column1-Header1">
+                            <p>Units</p>
+                        </th>
+                        <th class="HeadD-Column1-Header1">
+                            <p>Definition</p>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>E<sub>a,total</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>lb/min</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Total emissions of pollutant a</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>ER<sub>a,i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>lb/min</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>Emissions rate of pollutant a at hour i</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>ER<sub>a,i+1</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>lb/min</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Emissions rate of pollutant a at hour i+1</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>Δt</p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>Min</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>Time step, 60</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyB-Column1-Body1">
+                            <p>N</p>
+                        </td>
+                        <td class="BodyB-Column1-Body1">
+                            <p>—</p>
+                        </td>
+                        <td class="BodyA-Column1-Body1">
+                            <p>Number of hours </p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

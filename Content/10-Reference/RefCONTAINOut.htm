@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Containment Resources Output Parameters</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <link href="../Resources/TableStyles/AlternatingRows.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1><a name="kanchor638"></a>Containment Resources Output Parameters</h1>
+            <table style="caption-side: top;mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" class="TableStyle-AlternatingRows" cellspacing="0">
+                <col style="width: 15%;" class="Column-Column1" />
+                <col style="width: 20%;" class="Column-Column1" />
+                <col style="width: 65%;" class="Column-Column1" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">Name</th>
+                        <th class="HeadE-Column1-Header1">Units</th>
+                        <th class="HeadD-Column1-Header1">Brief Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor639"></a>Contain Status
+                </td>
+                        <td class="BodyE-Column1-Body1">(A choice)
+                </td>
+                        <td class="BodyD-Column1-Body1">The final status of the initial attack effort. This parameter has three possible values:<br /><br />(1) Contained, which indicates that the fire was successfully contained using one or more of the specified resources,<br /><br />(2) Withdrawn, which indicates that the fire escaped containment after resources arrived and constructed some containment line, but where the resource were withdrawn because the specified resource duration was exceeded, or<br /><br />(3) Escaped, which indicates that the specified available resources are insufficient to contain the fire.
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor640"></a>Contained Area
+                </td>
+                        <td class="BodyE-Column1-Body2">Acres, hectares, meters squared 
+                </td>
+                        <td class="BodyD-Column1-Body2">The size of the fire enclosed by the containment line. The contained area will be larger than the fire area at the time of containment when the line construction offset is greater than zero.  If the fire escapes because resource productivity is insufficient or because all specified resources have arrived at the fire and their duration times have expired, the contained area is given as -1.
+                </td>
+                    </tr>
+                    <tr class="Body-Body1" data-mc-conditions="Default.LaterRelease">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor641"></a>Containment Diagram (<em>forthcoming</em>)
+                </td>
+                        <td class="BodyE-Column1-Body1">NA
+                </td>
+                        <td class="BodyD-Column1-Body1">When the containment diagram is implemented, it  will show the final fire shape, size, and constructed fireline at the time the fire was successfully contained or escaped initial attack (all resources are applied and their durations expire before containment is achieved).
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor642"></a>Cost of Resources Used
+                </td>
+                        <td class="BodyE-Column1-Body2">Dollars
+                </td>
+                        <td class="BodyD-Column1-Body2">The total cost of all resources dispatched to the fire.  If a resource is dispatched to a fire, the resource cost is the resource base cost plus the resource hourly cost for the time spent on the fire until the fire is contained or the resource duration expires.
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor643"></a>Fire Area at Initial Attack
+                </td>
+                        <td class="BodyE-Column1-Body1">Acres, hectares, meters squared 
+                </td>
+                        <td class="BodyD-Column1-Body1">The fire size when the first resource begins suppression action on the fire.  Calculated from the fire size at report and the resource arrival time.
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor644"></a>Fireline Constructed
+                </td>
+                        <td class="BodyE-Column1-Body2">Chains, feet, meters
+                </td>
+                        <td class="BodyD-Column1-Body2">The total length of fireline constructed by all resources at the time the fire was contained or determined to have escaped. If the fire is not successfully contained, fireline constructed is the total length of fireline constructed by all resources at the time the last available resource duration expires. If the fire is successfully contained, fireline constructed is the total length of line constructed by all resources at the time of containment.
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor645"></a>Number of Resources Used
+                </td>
+                        <td class="BodyE-Column1-Body1">Whole numbers
+                </td>
+                        <td class="BodyD-Column1-Body1">Indicates those resources actually used to contain the fire. Number of resources used may be less than the number of resources specified on the worksheet if the fire is contained before all resources arrive.
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor646"></a>Perimeter at Initial Attack
+                </td>
+                        <td class="BodyE-Column1-Body2">Chains, feet, meters
+                </td>
+                        <td class="BodyD-Column1-Body2">Perimeter at initial attack is the perimeter of the elliptically shaped fire when the first resource begins suppression action on the fire.  Calculated from the fire size at report and the resource arrival time.
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyB-Column1-Body1"><a name="kanchor647"></a>Time from Report
+                </td>
+                        <td class="BodyB-Column1-Body1">Hour
+                </td>
+                        <td class="BodyA-Column1-Body1">The elapsed time from when the fire was reported until the fire was either successfully contained or escaped the initial attack made by the dispatched resources.
+                </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

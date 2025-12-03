@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-searchable="False" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Landscape Data Parameters</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <link href="../Resources/TableStyles/AlternatingRows.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1><a name="kanchor676"></a>Landscape Data Parameters</h1>
+            <p>On the same page in IFTDSS  where you set the values for these options, you also have the option of selecting either the Finney method or the Scott and Reinhardt method for calculating crown fire  potential. See <a href="RefFlamMapCrownFireCalc.htm">Crown Fire Calculations Options</a> for a comparison of these two methods.</p>
+            <table style="width: 100%;mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" class="TableStyle-AlternatingRows" cellspacing="0">
+                <col class="Column-Column1" />
+                <col class="Column-Column1" />
+                <col class="Column-Column1" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">Name</th>
+                        <th class="HeadE-Column1-Header1">Units</th>
+                        <th class="HeadD-Column1-Header1">Brief Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor677"></a>Aspect
+					</td>
+                        <td class="BodyE-Column1-Body1">Degrees
+					</td>
+                        <td class="BodyD-Column1-Body1">The direction a slope or other topographic feature is facing. 
+					</td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor678"></a>Canopy Base Height
+					</td>
+                        <td class="BodyE-Column1-Body2">Feet, meters
+					</td>
+                        <td class="BodyD-Column1-Body2"><a name="kanchor679"></a>Canopy base height for a single tree is the height to the bottom of the live crown. Canopy base height for fire simulation at a stand level becomes more complicated because this parameter is important for determining transition from surface fire to crown fire. Therefore, on a stand or area basis, CBH also incorporates the effects of any ladder fuels present to increase vertical fuel continuity and assist in transitioning the fire from a surface fire to a crown fire.
+					</td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor680"></a>Canopy Bulk Density
+					</td>
+                        <td class="BodyE-Column1-Body1">Pounds/foot<sup>3</sup>, kilograms/meter<sup>3</sup>, 
+					</td>
+                        <td class="BodyD-Column1-Body1"><a name="kanchor681"></a>Canopy bulk density is the mass of available canopy fuel per unit of canopy volume. It is a bulk property of a plot, stand, or group of trees, not of an individual tree. CBD is needed to determine the characteristics of crown fires, such as whether a crown fire is active or passive.
+					</td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor682"></a>Canopy Coverage
+					</td>
+                        <td class="BodyE-Column1-Body2">Percentage
+					</td>
+                        <td class="BodyD-Column1-Body2"><a name="kanchor683"></a>The horizontal percentage of the ground surface that is covered by tree crowns. In IFTDSS, canopy cover is a stand-level descriptor. In FlamMap, canopy cover is a necessary input for computing wind reduction factors and shading in the optional dead fuel moisture model.
+					</td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor684"></a>Canopy Height
+					</td>
+                        <td class="BodyE-Column1-Body1">Feet, meters
+					</td>
+                        <td class="BodyD-Column1-Body1"><a name="kanchor685"></a>Canopy height or stand height for fire behavior modeling is the average height of the dominant or co-dominant tree layer in a stand. Canopy height is <i>not</i> the height of the tallest tree in the stand or an average height of all trees within the given area. Canopy height is used in fire behavior modeling for computing the reduction of 20-ft wind speeds to midflame wind speeds and for computing spotting distances from torching trees.
+					</td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor686"></a>Elevation
+					</td>
+                        <td class="BodyE-Column1-Body2">Feet, meters
+					</td>
+                        <td class="BodyD-Column1-Body2">The height above sea level of the area of interest. Elevation is needed for fire behavior simulations to adiabatically adjust temperature and humidity and to convert fire spread between horizontal and slope distances.
+					</td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor687"></a>Fire Behavior Fuel Model
+					</td>
+                        <td class="BodyE-Column1-Body1">NA
+					</td>
+                        <td class="BodyD-Column1-Body1"><a name="kanchor688"></a>A fuel model is a set of fuelbed information needed by fire behavior or fire effects modules. Each fire behavior fuel model represents the characteristic biomass (or “fuels”) present in a landscape that, when burned, produce a characteristic set of fire behaviors. Fire behavior fuel models are available for a range of vegetation types, including grasslands, shrublands, forests, and harvest units (slash). <a name="kanchor689"></a>For fire behavior modeling, IFTDSS supports the original 13 fire behavior fuel models described by Anderson (<a href="Bibliography.htm#Anderson1982">1982</a>) and the <a name="kanchor690"></a>40 standard fire behavior fuel models described by Scott and Burgan (<a href="Bibliography.htm#ScottandBurgen2005">2005</a>).
+					</td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyB-Column1-Body2"><a name="kanchor691"></a>Slope
+					</td>
+                        <td class="BodyB-Column1-Body2">Percentage, degrees
+					</td>
+                        <td class="BodyA-Column1-Body2"><a name="kanchor692"></a>Slope is the ratio of the elevational change (rise) over a horizontal distance (run). For a given land unit, the slope is a measure of the inclination or steepness expressed in either percentage or degrees. For fire behavior and fire effects modeling, slope is an essential parameter used to calculate slope influences on fire spread and solar radiance.
+					</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

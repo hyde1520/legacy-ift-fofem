@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Fire Size Calculations</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <link href="../Resources/TableStyles/AlternatingRows.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div>
+        </div>
+        <div role="main" id="mc-main-content">
+            <h1>Fire Size Calculations</h1>
+            <p>The fire size represents the cumulative fire size at a given hour. FEPS interpolates between the user-specified fire sizes using one of two equations, depending on the fire type. For a fire with a fire shape of “linear progression” (generally prescription burns), intermediate areas for each hour are calculated using the following equation.</p>
+            <p>
+                <img src="../GeneratedImages/Equations/Equation27.svg" alt="" class="mcReset" />
+            </p>
+            <p>For a freely spreading oval fire shape (generally wildland fires), intermediate areas for each hour are calculated as follows:</p>
+            <p>
+                <img src="../GeneratedImages/Equations/Equation28.svg" alt="" class="mcReset" />
+            </p>
+            <p>The following table provides the definitions of these variables.</p>
+            <table style="mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" class="TableStyle-AlternatingRows" cellspacing="0">
+                <col class="Column-Column1" style="width: 168px;" />
+                <col class="Column-Column1" style="width: 107px;" />
+                <col class="Column-Column1" style="width: 513px;" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">
+                            <p>Variable</p>
+                        </th>
+                        <th class="HeadE-Column1-Header1">
+                            <p>Units</p>
+                        </th>
+                        <th class="HeadD-Column1-Header1">
+                            <p>Definition</p>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>Area<sub>i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>acres</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Total cumulative area at hour i</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>Area<sub>j</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>acres</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>User-specified cumulative area at hour j</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>Area<sub>k</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>acres</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>User-specified cumulative area at hour k</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2">
+                            <p>H<sub>i</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body2">
+                            <p>—</p>
+                        </td>
+                        <td class="BodyD-Column1-Body2">
+                            <p>Hour i</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1">
+                            <p>H<sub>j</sub></p>
+                        </td>
+                        <td class="BodyE-Column1-Body1">
+                            <p>—</p>
+                        </td>
+                        <td class="BodyD-Column1-Body1">
+                            <p>Hour j</p>
+                        </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyB-Column1-Body2">
+                            <p>H<sub>k</sub></p>
+                        </td>
+                        <td class="BodyB-Column1-Body2">
+                            <p>—</p>
+                        </td>
+                        <td class="BodyA-Column1-Body2">
+                            <p>Hour k</p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div>
+                <form>
+                    <fieldset class="note">
+                        <legend>&#160;&#160;&#160;Note&#160;&#160;&#160;</legend>
+                        <p class="noteBody">H<sub>j</sub> ≤ H<sub>i</sub> ≤ H<sub>k</sub></p>
+                    </fieldset>
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

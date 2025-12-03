@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="miniTOCpage" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Containment Resources Input Parameters</title>
+        <link href="../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/IFTDSS_help.css" rel="stylesheet" type="text/css" />
+        <link href="../Resources/TableStyles/AlternatingRows.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <script src="../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/foundation.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <div role="main" id="mc-main-content">
+            <h1><a name="kanchor1293"></a>Containment Resources Input Parameters</h1>
+            <table style="caption-side: top;mc-table-style: url('../Resources/TableStyles/AlternatingRows.css');" class="TableStyle-AlternatingRows" cellspacing="0">
+                <col style="width: 15%;" class="Column-Column1" />
+                <col style="width: 20%;" class="Column-Column1" />
+                <col style="width: 65%;" class="Column-Column1" />
+                <thead>
+                    <tr class="Head-Header1">
+                        <th class="HeadE-Column1-Header1">Name
+                </th>
+                        <th class="HeadE-Column1-Header1">Units
+                </th>
+                        <th class="HeadD-Column1-Header1">Brief Description
+                </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor1294"></a>Duration
+                </td>
+                        <td class="BodyE-Column1-Body1">Hour
+                </td>
+                        <td class="BodyD-Column1-Body1">The amount of time during which the containment resource is able to sustain its resource line production rate.  The resource begins line construction at its designated resource arrival time, performs line construction at its specified resource line production rate, and stops line construction after its resource duration has expired.
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor1295"></a>Fire Size At Report
+                </td>
+                        <td class="BodyE-Column1-Body2">Acres, hectares
+                </td>
+                        <td class="BodyD-Column1-Body2">The area of a fire that started from a point source.&#160; Based on the elliptical fire shape model, fire size at report is calculated based on maximum rate of spread, effective wind speed, and elapsed time.&#160; This variable applies to surface fire.
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor1296"></a>Length-to-Width Ratio
+                </td>
+                        <td class="BodyE-Column1-Body1">A ratio
+                </td>
+                        <td class="BodyD-Column1-Body1">The ratio of the length to the width of a surface fire which is a function of the effective wind speed.  For example, fires that burn under a high wind speed will be long and narrow with a large length-to-width ratio. 
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor1297"></a>Line Construction Offset
+                </td>
+                        <td class="BodyE-Column1-Body2">Chain
+                </td>
+                        <td class="BodyD-Column1-Body2">The distance from the fire at which the suppression line is constructed.  A line construction offset distance of zero indicates a direct attack, while any other value indicates a parallel attack.
+                </td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor1298"></a>Resource Arrival Time
+                </td>
+                        <td class="BodyE-Column1-Body1">Hour
+                </td>
+                        <td class="BodyD-Column1-Body1">The elapsed time from when the fire was reported until the containment resource arrives at the fire and begins line construction. All firefighting activities that occur before line construction begins should be accounted for in the resource arrival time (for example, travel time to fire, scouting and size up, and safety zone construction).
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyE-Column1-Body2"><a name="kanchor1299"></a><a name="ResourceLineProdRateParam"></a>Resource Line Production Rate
+                </td>
+                        <td class="BodyE-Column1-Body2">Chains per hour
+                </td>
+                        <td class="BodyD-Column1-Body2">The average, sustained rate at which the resource can build and hold fireline.  In this fire module, the total line production rate is entered for a resource. The rate at which the resource can build line is assumed to be split evenly between the right and left flanks of the fire.<br /><br />For example, a crew (or single piece of equipment) that constructs fireline at 20 chains per hour is assumed to be constructing 10 chains per hour on the left flank and another 10 chains per hour on the right flank.<br /><br />For more information on production rates, see <a href="RefCONTAINProdRates1.htm" class="MCXref xref"><b>Sustained Fireline Production Rates</b></a>, <a href="RefCONTAINProdRates2.htm" class="MCXref xref"><b>Fireline Production Rates for Initial Action by Hand Crews</b></a>, <a href="RefCONTAINProdRates3.htm" class="MCXref xref"><b>Fireline Production Rates for Initial Action by Engine Crews</b></a>, <a href="RefCONTAINProdRates4.htm" class="MCXref xref"><b>Fireline Explosives Crews Production Rates</b></a>, <a href="RefCONTAINProdRates5.htm" class="MCXref xref"><b>Bulldozer Fireline Construction Rates</b></a>, and <a href="RefCONTAINProdRates6.htm" class="MCXref xref"><b>Tractor-Plow Fireline Production Rates</b></a>.</td>
+                    </tr>
+                    <tr class="Body-Body1">
+                        <td class="BodyE-Column1-Body1"><a name="kanchor1300"></a>Suppression Tactic
+                </td>
+                        <td class="BodyE-Column1-Body1">(A choice)
+                </td>
+                        <td class="BodyD-Column1-Body1">There are two possible suppression tactics: (1) Head attack, where fireline is constructed at the head of the fire and proceeds at an equal rate down both flanks; or (2) Rear attack, where fireline is constructed at the rear of the fire and proceeds at an equal rate up both flanks.
+                </td>
+                    </tr>
+                    <tr class="Body-Body2">
+                        <td class="BodyB-Column1-Body2"><a name="kanchor1301"></a>Surface Rate of Spread
+                </td>
+                        <td class="BodyB-Column1-Body2">Chains per hour, meters per minute 
+                </td>
+                        <td class="BodyA-Column1-Body2">Surface rate of spread is the "speed" the fire travels through the surface fuels. Surface fuels include the litter, grass, brush, and other dead and live vegetation within about 6 feet of the ground.
+                </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>
